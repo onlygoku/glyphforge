@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  font-family: 'Material Symbols Outlined';
+  font-style: normal;
+  font-size: 24px;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+}
+
+.ascii-canvas {
+  font-family: 'Courier New', Courier, monospace;
+  line-height: 0.65;
+  letter-spacing: 0.1em;
+  white-space: pre;
+  user-select: all;
+}
+
+.hud-glass {
+  background: rgba(38, 38, 38, 0.6);
+  backdrop-filter: blur(20px);
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0e0e0e; }
+::-webkit-scrollbar-thumb { background: #262626; }
+::-webkit-scrollbar-thumb:hover { background: #97a9ff; }
+
+input[type=range] {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+}
+input[type=range]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: #97a9ff;
+  cursor: pointer;
+  box-shadow: 0 0 6px rgba(151,169,255,0.5);
+}
+
+.peer:checked ~ .peer-checked\:bg-primary { background-color: #97a9ff; }
+.peer:checked ~ div .peer-checked\:after\:translate-x-full::after { transform: translateX(100%); }
